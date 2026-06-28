@@ -1,0 +1,5 @@
+<urlset>
+  <url><loc>/relative</loc><lastmod>not-a-date</lastmod><priority>2</priority><changefreq>sometimes</changefreq></url>
+  <url><loc>https://example.com/a page</loc></url>
+  <url><loc>https://example.com/a page</loc></url>
+</urlset>

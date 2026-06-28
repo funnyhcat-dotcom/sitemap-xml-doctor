@@ -1,0 +1,21 @@
+{
+  "name": "sitemap-xml-doctor",
+  "version": "0.1.0",
+  "description": "Audit sitemap.xml files for common SEO and indexing issues.",
+  "type": "module",
+  "bin": {
+    "sitemap-xml-doctor": "bin/sitemap-xml-doctor.js",
+    "sitemap-doctor": "bin/sitemap-xml-doctor.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node bin/sitemap-xml-doctor.js --help && node bin/sitemap-xml-doctor.js examples/good.xml && node bin/sitemap-xml-doctor.js examples/bad.xml --format json > /tmp/sitemap-xml-doctor.json && node -e \"JSON.parse(require('fs').readFileSync('/tmp/sitemap-xml-doctor.json','utf8'))\""
+  },
+  "keywords": ["sitemap", "sitemap-xml", "seo", "indexing", "audit", "cli", "developer-tools"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/sitemap-xml-doctor.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/sitemap-xml-doctor/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/sitemap-xml-doctor#readme"
+}

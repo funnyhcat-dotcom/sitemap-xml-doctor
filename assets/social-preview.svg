@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <rect x="84" y="84" width="1032" height="462" rx="34" fill="#1e293b" stroke="#334155" stroke-width="4"/>
+  <text x="126" y="208" fill="#f8fafc" font-family="Arial, sans-serif" font-size="76" font-weight="700">sitemap-xml-doctor</text>
+  <text x="126" y="304" fill="#93c5fd" font-family="Arial, sans-serif" font-size="40">Audit sitemap.xml before launch</text>
+  <text x="126" y="414" fill="#cbd5e1" font-family="monospace" font-size="34">npx sitemap-xml-doctor public/sitemap.xml</text>
+  <text x="126" y="486" fill="#94a3b8" font-family="monospace" font-size="28">SEO · indexing · loc · lastmod · sitemap</text>
+</svg>
